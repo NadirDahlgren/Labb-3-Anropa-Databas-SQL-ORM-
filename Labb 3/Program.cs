@@ -185,7 +185,7 @@ namespace Labb_3
             Student newStudent = new Student(); 
             bool userAddStudent = true;
 
-            Console.WriteLine("Ny student:\n Ange förnamn:");
+            Console.WriteLine("Ny student:\n");
             while (userAddStudent)
             {
                 Console.WriteLine
